@@ -1,4 +1,5 @@
 # Cell 1
+# Cell 1
 import math
 def activation_derivatives(x: float) -> dict[str, float]:
     """
