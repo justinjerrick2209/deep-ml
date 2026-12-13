@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:19:18.921Z",
+  "generated_at": "2026-12-13T11:16:17.702Z",
   "items": {
     "math:30": {
       "kind": "math",
@@ -328,6 +328,19 @@
       "path": "problems/0056-kl-divergence-between-two-normal-distributions",
       "first_solved_at": "2026-12-12T13:19:19.098Z",
       "last_pushed_at": "2026-12-12T13:19:19.098Z",
+      "language": "python",
+      "lines": 4
+    },
+    "problem:1221": {
+      "kind": "problem",
+      "id": "1221",
+      "title": "Reshape and Transpose a Tensor",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1221",
+      "path": "problems/1221-reshape-and-transpose-a-tensor",
+      "first_solved_at": "2026-12-13T11:16:17.862Z",
+      "last_pushed_at": "2026-12-13T11:16:17.862Z",
       "language": "python",
       "lines": 4
     }
