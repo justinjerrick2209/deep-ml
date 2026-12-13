@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:31:08.256Z",
+  "generated_at": "2026-12-13T11:35:50.523Z",
   "items": {
     "math:30": {
       "kind": "math",
@@ -392,7 +392,7 @@
       "url": "https://www.deep-ml.com/problems/1223",
       "path": "problems/1223-gradient-of-a-weighted-sum-of-squares",
       "first_solved_at": "2026-12-13T11:31:08.314Z",
-      "last_pushed_at": "2026-12-13T11:31:08.314Z",
+      "last_pushed_at": "2026-12-13T11:35:50.723Z",
       "language": "python",
       "lines": 12
     }
